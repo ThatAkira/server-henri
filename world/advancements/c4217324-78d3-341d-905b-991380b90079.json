@@ -4984,5 +4984,17 @@
     },
     "done": true
   },
+  "waystones:recipes/tools/twinbound_feather": {
+    "criteria": {
+      "has_feather": "2026-12-12 20:56:12 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/book": {
+    "criteria": {
+      "has_the_recipe": "2026-12-12 20:55:52 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
