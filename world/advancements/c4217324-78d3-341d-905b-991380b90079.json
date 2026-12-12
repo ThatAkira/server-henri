@@ -4860,9 +4860,9 @@
     },
     "done": true
   },
-  "farmersdelight:main/place_cooking_pot": {
+  "minecraft:recipes/misc/nether_brick": {
     "criteria": {
-      "cooking_pot": "2026-12-12 15:50:51 +0000"
+      "has_netherrack": "2026-12-12 15:16:02 +0000"
     },
     "done": true
   },
@@ -4872,21 +4872,33 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/creeper_banner_pattern": {
-    "criteria": {
-      "has_creeper_head": "2026-12-12 16:01:04 +0000"
-    },
-    "done": true
-  },
   "lootr:10loot": {
     "criteria": {
       "opened_10": "2026-12-12 15:45:16 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/misc/nether_brick": {
+  "farmersdelight:main/place_cooking_pot": {
     "criteria": {
-      "has_netherrack": "2026-12-12 15:16:02 +0000"
+      "cooking_pot": "2026-12-12 15:50:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/creeper_banner_pattern": {
+    "criteria": {
+      "has_creeper_head": "2026-12-12 16:01:04 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-12 16:18:16 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/mangrove_cabinet": {
+    "criteria": {
+      "has_mangrove_trapdoor": "2026-12-12 16:34:59 +0000"
     },
     "done": true
   },
