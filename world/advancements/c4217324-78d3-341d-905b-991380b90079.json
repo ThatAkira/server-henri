@@ -3263,6 +3263,7 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
+      "sugar_cane": "2026-12-12 18:27:49 +0000",
       "onion": "2026-12-10 16:11:58 +0000",
       "wheat": "2026-12-09 13:08:27 +0000"
     },
@@ -4899,6 +4900,36 @@
   "farmersdelight:recipes/decorations/mangrove_cabinet": {
     "criteria": {
       "has_mangrove_trapdoor": "2026-12-12 16:34:59 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/garapa": {
+    "criteria": {
+      "has_ingredients": "2026-12-12 18:27:42 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/sweet_dough": {
+    "criteria": {
+      "has_sugar": "2026-12-12 18:47:42 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/dough": {
+    "criteria": {
+      "has_sugar": "2026-12-12 18:47:42 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/cake_dough": {
+    "criteria": {
+      "has_sugar": "2026-12-12 18:47:42 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/condensed_milk_cooking_pot": {
+    "criteria": {
+      "has_ingredients": "2026-12-12 18:47:42 +0000"
     },
     "done": true
   },

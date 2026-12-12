@@ -329,3 +329,28 @@
 [18:21:47] [Server thread/WARN]: Tried to load a block entity for block Block{farm_and_charm:grandmothers_strawberry_cake_block}[animated=false,bites=0,facing=east] but failed at location class_2338{x=760, y=67, z=-1623}
 [18:21:47] [Server thread/WARN]: Tried to load a block entity for block Block{bakery:toast_block}[animated=false,facing=north,stack=3] but failed at location class_2338{x=760, y=67, z=-1621}
 [18:25:41] [Server thread/INFO]: Mod proxy <unnamed> resolved as net.blay09.mods.balm.fabric.compat.trinkets.TrinketsIntegration@6de98d73
+[18:34:41] [Server thread/INFO]: [Not Secure] <Akira42752> as uvas boas pra comer são as que estão na parte de tras da casa
+[18:35:04] [Server thread/INFO]: [Not Secure] <Cap1vara> to comendo pão
+[18:35:14] [Server thread/INFO]: [Not Secure] <Akira42752> as uvas são melhores não?
+[18:35:28] [Server thread/INFO]: [Not Secure] <Cap1vara> n sei
+[18:35:46] [Server thread/INFO]: Cap1vara has made the advancement [Stone Age]
+[18:35:49] [Server thread/INFO]: [Not Secure] <Akira42752> são a mesma coisa
+[18:35:53] [Server thread/INFO]: [Not Secure] <Akira42752> acabei de ver
+[18:44:45] [Server thread/INFO]: Akira42752 lost connection: Timed out
+[18:44:45] [Server thread/INFO]: Akira42752 left the game
+[18:44:45] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[18:45:21] [Server thread/INFO]: Akira42752[/127.26.202.93:51853] logged in with entity id 23714 at (-19.459878346654516, 62.110764312744145, 101.00605493079485)
+[18:45:21] [Server thread/INFO]: Sending server config values to client
+[18:45:21] [Server thread/INFO]: Akira42752 joined the game
+[18:45:21] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_1690['Oak Boat'/23715, l='ServerLevel[world]', x=-19.46, y=62.52, z=101.01] as it would cause deadlock
+[18:45:21] [Server thread/INFO]: [voicechat] Received secret request of Akira42752 (20)
+[18:45:21] [Server thread/INFO]: [voicechat] Sent secret to Akira42752
+[18:45:21] [Server thread/INFO]: Receiving client config
+[18:46:43] [Server thread/INFO]: Cap1vara has made the advancement [Getting an Upgrade]
+[18:46:50] [Server thread/INFO]: Cap1vara has made the advancement [Minecraft: Trial(s) Edition]
+[18:47:02] [Server thread/INFO]: [Not Secure] <Akira42752> cara
+[18:51:30] [Server thread/INFO]: [Not Secure] <Akira42752> se tu achar uma taiga, pode pegar as uvas pfv?
+[18:51:38] [Server thread/INFO]: [Not Secure] <Cap1vara> ok
+[18:52:47] [Server thread/INFO]: Cap1vara has made the advancement [Suit Up]
+[18:53:15] [Server thread/INFO]: Cap1vara has made the advancement [Diamonds!]
+[18:57:14] [Server thread/INFO]: Cap1vara has made the advancement [Monster Hunter]
