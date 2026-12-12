@@ -4912,6 +4912,30 @@
     },
     "done": true
   },
+  "bakery:recipes/sweet_dough": {
+    "criteria": {
+      "has_sugar": "2026-12-12 18:47:42 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/dough": {
+    "criteria": {
+      "has_sugar": "2026-12-12 18:47:42 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/cake_dough": {
+    "criteria": {
+      "has_sugar": "2026-12-12 18:47:42 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/condensed_milk_cooking_pot": {
+    "criteria": {
+      "has_ingredients": "2026-12-12 18:47:42 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/cooking/mushroom_rice": {
     "criteria": {
       "has_any_ingredient": "2026-12-12 19:54:15 +0000"
@@ -4930,21 +4954,9 @@
     },
     "done": true
   },
-  "bakery:recipes/sweet_dough": {
+  "minecraft:recipes/food/mushroom_stew": {
     "criteria": {
-      "has_sugar": "2026-12-12 18:47:42 +0000"
-    },
-    "done": true
-  },
-  "bakery:recipes/dough": {
-    "criteria": {
-      "has_sugar": "2026-12-12 18:47:42 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/tools/lead": {
-    "criteria": {
-      "has_slime_ball": "2026-12-12 20:18:50 +0000"
+      "has_brown_mushroom": "2026-12-12 19:54:15 +0000"
     },
     "done": true
   },
@@ -4954,33 +4966,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/tools/lead": {
+    "criteria": {
+      "has_slime_ball": "2026-12-12 20:18:50 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/sticky_piston": {
     "criteria": {
       "has_slime_ball": "2026-12-12 20:18:50 +0000"
     },
     "done": true
   },
-  "bakery:recipes/cake_dough": {
-    "criteria": {
-      "has_sugar": "2026-12-12 18:47:42 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/redstone/slime_block": {
     "criteria": {
       "has_slime_ball": "2026-12-12 20:18:50 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:farmersdelight/recipes/cooking/condensed_milk_cooking_pot": {
-    "criteria": {
-      "has_ingredients": "2026-12-12 18:47:42 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/mushroom_stew": {
-    "criteria": {
-      "has_brown_mushroom": "2026-12-12 19:54:15 +0000"
     },
     "done": true
   },
