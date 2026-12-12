@@ -3847,6 +3847,8 @@
   },
   "vinery:main/wine_somelier": {
     "criteria": {
+      "has_red_wine": "2026-12-12 19:09:04 +0000",
+      "has_bottle_mojang_noir": "2026-12-12 19:17:57 +0000",
       "has_lilitu_wine": "2026-12-10 15:22:40 +0000",
       "has_cherry_wine": "2026-12-09 17:44:52 +0000"
     },
