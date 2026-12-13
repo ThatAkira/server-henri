@@ -3272,7 +3272,8 @@
     "criteria": {
       "sugar_cane": "2026-12-12 18:27:49 +0000",
       "onion": "2026-12-10 16:11:58 +0000",
-      "wheat": "2026-12-09 13:08:27 +0000"
+      "wheat": "2026-12-09 13:08:27 +0000",
+      "brown_mushroom": "2026-12-13 02:32:35 +0000"
     },
     "done": false
   },
@@ -5020,12 +5021,6 @@
     },
     "done": true
   },
-  "lootr:emergency_escape_hatch": {
-    "criteria": {
-      "trapdoor_triggered": "2026-12-13 00:59:53 +0000"
-    },
-    "done": true
-  },
   "farmersdelight:recipes/food/sweet_berry_cookie": {
     "criteria": {
       "has_sweet_berries": "2026-12-13 00:37:25 +0000"
@@ -5035,6 +5030,54 @@
   "moredelight:recipes/food/toast_with_sweet_berries": {
     "criteria": {
       "has_sweet_berries": "2026-12-13 00:37:25 +0000"
+    },
+    "done": true
+  },
+  "lootr:emergency_escape_hatch": {
+    "criteria": {
+      "trapdoor_triggered": "2026-12-13 00:59:53 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/gold_nugget_from_smelting_knife": {
+    "criteria": {
+      "has_golden_knife": "2026-12-13 01:28:17 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/gold_nugget_from_blasting_knife": {
+    "criteria": {
+      "has_golden_knife": "2026-12-13 01:28:17 +0000"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/stack_upgrade_tier_3": {
+    "criteria": {
+      "has_the_recipe": "2026-12-13 01:59:17 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/bread_basket": {
+    "criteria": {
+      "has_tray": "2026-12-13 02:05:19 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/flour_bag": {
+    "criteria": {
+      "has_flour": "2026-12-13 02:25:58 +0000"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/xp_pump_upgrade": {
+    "criteria": {
+      "has_advanced_pump_upgrade": "2026-12-13 02:20:13 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/place_baker_station": {
+    "criteria": {
+      "baker_station": "2026-12-13 02:26:17 +0000"
     },
     "done": true
   },
