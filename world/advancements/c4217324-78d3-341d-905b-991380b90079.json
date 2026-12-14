@@ -5273,6 +5273,12 @@
     },
     "done": true
   },
+  "refinedstorage:storing_items": {
+    "criteria": {
+      "storage_disk_in_inventory": "2026-12-14 17:18:47 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/granite": {
     "criteria": {
       "has_quartz": "2026-12-14 16:28:43 +0000"
