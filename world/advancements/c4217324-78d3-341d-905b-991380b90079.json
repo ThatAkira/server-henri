@@ -5081,6 +5081,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
+    "criteria": {
+      "has_chicken": "2026-12-14 13:48:42 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-12-14 13:48:42 +0000"
+    },
+    "done": true
+  },
   "waystones:recipes/decorations/return_scroll": {
     "criteria": {
       "has_paper": "2026-12-14 12:55:55 +0000"
@@ -5090,6 +5102,24 @@
   "vinery:main/vineyard_visionary": {
     "criteria": {
       "has_the_items": "2026-12-14 13:05:25 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_everything": {
+    "criteria": {
+      "bakery:baguette": "2026-12-14 13:57:32 +0000"
+    },
+    "done": false
+  },
+  "bakery:main/get_all_baked_goods": {
+    "criteria": {
+      "bakery:baguette": "2026-12-14 13:57:32 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-12-14 13:48:42 +0000"
     },
     "done": true
   },
