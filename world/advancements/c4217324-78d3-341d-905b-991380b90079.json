@@ -5063,21 +5063,57 @@
     },
     "done": true
   },
-  "farm_and_charm:recipes/flour_bag": {
-    "criteria": {
-      "has_flour": "2026-12-13 02:25:58 +0000"
-    },
-    "done": true
-  },
   "sophisticatedbackpacks:recipes/misc/xp_pump_upgrade": {
     "criteria": {
       "has_advanced_pump_upgrade": "2026-12-13 02:20:13 +0000"
     },
     "done": true
   },
+  "farm_and_charm:recipes/flour_bag": {
+    "criteria": {
+      "has_flour": "2026-12-13 02:25:58 +0000"
+    },
+    "done": true
+  },
   "bakery:main/place_baker_station": {
     "criteria": {
       "baker_station": "2026-12-13 02:26:17 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/return_scroll": {
+    "criteria": {
+      "has_paper": "2026-12-14 12:55:55 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/vineyard_visionary": {
+    "criteria": {
+      "has_the_items": "2026-12-14 13:05:25 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/form_obsidian": {
+    "criteria": {
+      "obsidian": "2026-12-14 13:02:32 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cartography_table": {
+    "criteria": {
+      "has_paper": "2026-12-14 12:55:55 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/blank_scroll": {
+    "criteria": {
+      "has_paper": "2026-12-14 12:55:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/enchanting_table": {
+    "criteria": {
+      "has_obsidian": "2026-12-14 13:02:32 +0000"
     },
     "done": true
   },
