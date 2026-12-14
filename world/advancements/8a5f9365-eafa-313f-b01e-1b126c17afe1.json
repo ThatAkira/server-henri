@@ -5695,9 +5695,9 @@
     },
     "done": true
   },
-  "minecraft:story/enchant_item": {
+  "minecraft:recipes/building_blocks/acacia_planks": {
     "criteria": {
-      "enchanted_item": "2026-12-14 14:00:52 +0000"
+      "has_log": "2026-12-14 13:35:24 +0000"
     },
     "done": true
   },
@@ -5707,9 +5707,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/acacia_planks": {
+  "minecraft:story/enchant_item": {
     "criteria": {
-      "has_log": "2026-12-14 13:35:24 +0000"
+      "enchanted_item": "2026-12-14 14:00:52 +0000"
     },
     "done": true
   },
